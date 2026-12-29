@@ -1,16 +1,28 @@
-## Hi there 👋
+<!-- Optional: swap in a clean 1280x320 banner image -->
+<!-- <p align="center"><img src="./banner.png" width="100%" alt="16sudo" /></p> -->
 
-<!--
-**16sudo/16sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### hey, i'm beso (`16sudo`)
 
-Here are some ideas to get you started:
+building native desktop tools, graphics utilities, and modding software in **rust**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### featured
+
+| project | what it does | stack |
+| :--- | :--- | :--- |
+| **[BesoOptics](https://github.com/16sudo/BesoOptics)** | 1:1 3D scope & custom crosshair studio for GTA VI | `Rust` `egui` `wgpu` |
+| **Project 2** | Short 6–8 word description of what it solves | `Rust` |
+
+---
+
+#### stack & focus
+`Rust` · `egui / eframe` · `wgpu / Shaders` · `Reverse Engineering` · `UI Systems`
+
+---
+
+<p align="left">
+  <a href="https://beso.wtf">website</a> ·
+  <a href="https://discord.gg/your-invite">discord</a> ·
+  <a href="https://x.com/yourhandle">x</a>
+</p>
