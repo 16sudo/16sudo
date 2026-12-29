@@ -1,5 +1,5 @@
 #### featured
-| **[BesoOptics](https://github.com/16sudo/BesoOptics)** | 1:1 3D scope & custom crosshair studio for GTA VI | `Rust` `egui` `wgpu` |
+| **[BesoOptics](https://github.com/16sudo/BesoOptics)** | 1:1 3D scope & custom crosshair studio for GTA VI | 
 ---
 #### stack & focus
 `Rust` · `c++` · `py` · `re` · `UI development` `claude maxxing`
