@@ -1,7 +1,7 @@
 #### featured
-| **[BesoOptics](https://github.com/16sudo/BesoOptics)** | 1:1 3D scope & custom crosshair studio for GTA VI | 
+| **[BesoOptics](https://github.com/16sudo/BesoOptics)** | 1:1 3D scope & custom crosshair studio for GTA VI | **
 
-| **[BesoSkins](https://github.com/16sudo/BesoSkins)** | Rust custom weapon skins & camo studio for GTA VI (129 camo slots, image importer) |
+| **[BesoSkins](https://github.com/16sudo/BesoSkins)** | Rust custom weapon skins & camo studio for GTA VI (129 camo slots, image importer) |**
 ---
 #### stack & focus
 `Rust` · `c++` · `py` · `re` · `UI development` `claude maxxing`
